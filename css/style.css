@@ -1,0 +1,39 @@
+/* Gunakan font sans-serif untuk seluruh teks */
+body {
+  font-family: sans-serif;
+  background-color: #cda2f5; /* Warna lembut (biru muda) */
+  margin: 20px;
+  line-height: 1.6;
+}
+
+/* Ubah warna teks heading menjadi biru */
+h1 {
+  color: blue !important;
+  margin-top: 0;
+}
+
+/* Atur jarak antar paragraf menggunakan margin */
+p {
+  margin-bottom: 15px;
+}
+
+/* Gaya tautan sederhana */
+a {
+  color: darkblue;
+  text-decoration: none;
+  font-weight: 600;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Gaya gambar memancing (dikecilkan jadi 50px) */
+img {
+  width: 1000px;        /* lebar gambar */
+  height: 1000px;       /* tinggi gambar */
+  object-fit: cover;  /* menjaga proporsi & crop rapi */
+  border-radius: 10px;
+  display: block;
+  margin-top: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
